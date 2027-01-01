@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Graph prompts · {{ROOT_NAME}}</title>
+  <style>
+{{CSS}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#stage">Skip to graphs</a>
+  <div class="app">
+    <header class="top">
+      <h1 class="brand">Graph <span>atlas</span></h1>
+      <p>{{ROOT_NAME}} · {{ACTIVE_COUNT}} active prompts</p>
+      <div class="grow"></div>
+      <input class="search" id="search" type="search" placeholder="Find a prompt" aria-label="Find a prompt">
+    </header>
+    <nav class="rail" id="rail" aria-label="Graph prompts"></nav>
+    <main class="stage" id="stage" tabindex="-1"></main>
+    <aside class="inspect" id="inspect" aria-live="polite"></aside>
+  </div>
+  <div class="popover" id="popover" hidden role="menu"></div>
+  <script type="application/json" id="graph-data">{{DATA}}</script>
+  <script>
+{{JS}}
+  </script>
+</body>
+</html>
