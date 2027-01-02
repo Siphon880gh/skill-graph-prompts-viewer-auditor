@@ -7,7 +7,7 @@ By Weng (Weng Fei Fung)
 <a target="_blank" href="https://www.linkedin.com/in/weng-fung/" rel="nofollow"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&labelColor=blue" alt="Linked-In" data-canonical-src="https://img.shields.io/badge/LinkedIn-blue?style=flat&amp;logo=linkedin&amp;labelColor=blue" style="max-width:10ch;"></a>
 <a target="_blank" href="https://www.youtube.com/@WengTeachesCode/" rel="nofollow"><img src="https://img.shields.io/badge/Youtube-red?style=flat&logo=youtube&labelColor=red" alt="Youtube" data-canonical-src="https://img.shields.io/badge/Youtube-red?style=flat&amp;logo=youtube&amp;labelColor=red" style="max-width:10ch;"></a>
 
-This skill scans a codebase for graph prompts and builds one interactive page at `view-graph/index.html`. The page is a clickable atlas of those prompts: what starts each graph, what it does, what ends it, and how it sits in the repo. The flow chart is drawn in SVG. It is not a Mermaid dump.
+This AI skill scans a codebase for graph prompts and builds one interactive page at `view-graph/index.html`. The page is a clickable atlas of those prompts: what starts each graph, what it does, what ends it, and how it sits in the repo. The flow chart is drawn in SVG. It is not a Mermaid dump.
 
 ## What it finds
 
@@ -21,7 +21,7 @@ Archived copies under `graph-history/` stay behind a History disclosure. `privat
 
 ## Use
 
-Ask the agent to view, map, or browse the graph prompts in a repository. The skill:
+Ask the agent to view, map, or browse the graph prompts in a repository. The AI skill:
 
 1. Scans the repo with `scripts/scan_graphs.py`
 2. Rewrites Starts, Does, Ends, and relevance for each active prompt
@@ -65,7 +65,7 @@ After `File` is chosen, the unused Page and Blocked paths turn gray.
 
 ## Layout
 
-- `SKILL.md` — when to use the skill and the scan/build workflow
+- `SKILL.md` — when to use the AI skill and the scan/build workflow
 - `reference.md` — scan model, page structure, and layout rules
 - `scripts/` — scanner and viewer builder
 - `templates/` — the single-page viewer
