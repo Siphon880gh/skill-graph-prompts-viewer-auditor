@@ -43,16 +43,25 @@ Open `view-graph/index.html`. Click a card or a node for a menu: open details, o
 The overview lists every active prompt and draws the main handoffs.
 
 ![Card menu for opening a graph or following a related prompt](docs/screenshots/card-menu.png)
-Click a card to open that graph or follow a related prompt. Unused cards stay gray.
+Click a card to open that graph or follow a related prompt. Intake can go to the manual orchestrator or the automatic research loop.
+
+![Manual path chosen, with the automatic path grayed out](docs/screenshots/overview-branch.png)
+Choosing the manual path keeps that handoff dark and grays the automatic alternate path.
+
+![Intake decision with Saved list and None branches](docs/screenshots/intake-branches.png)
+The intake graph shows both alternate paths from `I2`: review a saved list, or draft a new one.
+
+![None branch chosen, with the Saved list path grayed out](docs/screenshots/intake-branch-choice.png)
+Choosing `None` keeps the draft-list path dark and grays the saved-list alternate path.
 
 ![Source deep dive flow with Starts, Does, Ends, and relevance](docs/screenshots/graph-flow.png)
-Each graph view shows Starts, Does, Ends, and how the prompt sits in the codebase.
+The deep-dive graph shows three alternate paths from `D1`: Page, File, and Blocked.
 
 ![Node menu for opening details or choosing a branch](docs/screenshots/node-menu.png)
-Click a node to open its details or choose a branch.
+Click a node to open its details or choose one of those branches.
 
 ![Chosen File branch with the unused Page and Blocked paths grayed out](docs/screenshots/branch-choice.png)
-After a branch is chosen, the unused paths turn gray.
+After `File` is chosen, the unused Page and Blocked paths turn gray.
 
 ## Layout
 
