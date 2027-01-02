@@ -35,9 +35,30 @@ python3 "$SKILL_DIR/scripts/build_viewer.py" "<repo-root>" --from-json /tmp/grap
 
 Open `view-graph/index.html`. Click a card or a node for a menu: open details, or choose a branch. Unchosen branches turn gray.
 
+## Sample
+
+`view-graph-sample/` is a populated sample repo. Open `view-graph-sample/view-graph/index.html` to see the viewer without scanning another codebase.
+
+![Overview map of the five sample graph prompts](docs/screenshots/overview.png)
+The overview lists every active prompt and draws the main handoffs.
+
+![Card menu for opening a graph or following a related prompt](docs/screenshots/card-menu.png)
+Click a card to open that graph or follow a related prompt. Unused cards stay gray.
+
+![Source deep dive flow with Starts, Does, Ends, and relevance](docs/screenshots/graph-flow.png)
+Each graph view shows Starts, Does, Ends, and how the prompt sits in the codebase.
+
+![Node menu for opening details or choosing a branch](docs/screenshots/node-menu.png)
+Click a node to open its details or choose a branch.
+
+![Chosen File branch with the unused Page and Blocked paths grayed out](docs/screenshots/branch-choice.png)
+After a branch is chosen, the unused paths turn gray.
+
 ## Layout
 
 - `SKILL.md` — when to use the skill and the scan/build workflow
 - `reference.md` — scan model, page structure, and layout rules
 - `scripts/` — scanner and viewer builder
 - `templates/` — the single-page viewer
+- `view-graph-sample/` — populated sample repo and generated viewer
+- `docs/screenshots/` — README screenshots from that sample
